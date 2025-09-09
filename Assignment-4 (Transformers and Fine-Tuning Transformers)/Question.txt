@@ -1,0 +1,24 @@
+### Assignment
+
+- Dataset: https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews/data
+- Finetune 5 different models on a subset of the data and find the best working model.
+- Finetune the best model from above on the entire dataset.
+- Make sure to use a custom f1 score function for your evaluation.
+- Run inference on 10 randomly sampled reviews from the test data and display the output.
+- Helper code: https://drive.google.com/file/d/1GcjOQF34mUCpg_o6TUEYhgJz5wIDPkp7/view?usp=drive_link
+
+### Some encoder models that you can use:
+
+Old models:
+
+- Bert
+- Roberta
+- Deberta
+- Electra
+- DistilBERT
+
+New models:
+
+- ModernBERT
+- Ettin
+- GTE

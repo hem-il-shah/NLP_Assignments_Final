@@ -1,0 +1,15 @@
+# Assignment
+### Part 2
+
+Build a movie review sentiment classifier using `WordVectors`
+
+- Dataset: https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews/data
+- Tasks:
+    1. Perform text EDA
+    2. Clean the text - remove noisy tokens like punctuations and stopwords
+    3. Train an ML model of your choice using:
+        1. A pre-trained W2V model’s vector (pick any model from the web)
+        2. Custom Skip-gram vectors
+        3. Custom CBoW vectors
+        4. Custom FastText vectors
+    4. Tabulate the model performance stats.

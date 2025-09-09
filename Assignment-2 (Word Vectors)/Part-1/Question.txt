@@ -1,0 +1,7 @@
+# Assignment
+
+### Part 1
+
+- Use a pretrained word2vec model (example - `word2vec-google-news-300` )
+- Pick any 5 words of your choice and find the model similar words for each of these 5 words.
+- Just like the experiment from the lecture where we checked `king - man + woman ~= queen`  - come up with 2-3 similar examples and test them with the pre-trained word2vec model’s vectors.

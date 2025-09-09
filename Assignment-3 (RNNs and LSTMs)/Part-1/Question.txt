@@ -1,0 +1,12 @@
+# Assignment
+
+### Part 1
+
+Build a movie review sentiment classifier using `GloVe`  and `RNNs`
+
+- Dataset: https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews/data
+- Tasks:
+    1. Train a model using GloVE embeddings with Vanilla RNNs
+    2. Train a model using GloVE embeddings with LSTMs
+    3. Repeat [1] and [2] with on-the-fly embeddings using torch (ref - https://pytorch.org/docs/stable/generated/torch.nn.Embedding.html)
+- Submission date: 1st September, 2024

@@ -1,0 +1,13 @@
+# Assignment
+
+### Part 2
+
+Build a date parser using basic text processing and rules. (No ML models)
+
+- Dataset:
+[date_parser_testcases.csv](https://prod-files-secure.s3.us-west-2.amazonaws.com/2ad6026b-7cdc-4780-99a4-6e4e0034cf90/aabbc537-a7c4-478b-ba8a-2afc146a8d23/date_parser_testcases.csv)
+
+- Given a piece of text, extract the day, month and year info and present it in DD/MM/YYYY format.
+    - Example: “I went to London on 21st June, 2024” → 21/06/2024
+- Use only default python packages and regex (no ML models OR external libraries)
+- Submission date: 11th August, 2024

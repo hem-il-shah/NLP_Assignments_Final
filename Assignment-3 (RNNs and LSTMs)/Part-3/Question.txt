@@ -1,0 +1,10 @@
+# Assignment
+
+### Part 3
+
+- Develop a rules-based system that automatically transforms gendered pronouns in a sentence from one gender (male or female) to the opposite gender while preserving grammatical correctness and sentence meaning.
+- **Example:**
+    - Input: `"He gave her his book."`, Target gender: `female`
+    - Output: `"She gave him her book."`
+
+[pronoun_testcases.csv](attachment:2926e21b-0a09-447f-a9aa-3f8416711f39:pronoun_testcases.csv)

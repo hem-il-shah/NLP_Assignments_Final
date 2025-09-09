@@ -1,0 +1,8 @@
+## Task 2 -  Match names
+
+[base_names.csv](https://prod-files-secure.s3.us-west-2.amazonaws.com/2ad6026b-7cdc-4780-99a4-6e4e0034cf90/8e699c05-0e52-4d89-a9b6-f7ae40ff1615/base_names.csv)
+
+[name_variations.csv](https://prod-files-secure.s3.us-west-2.amazonaws.com/2ad6026b-7cdc-4780-99a4-6e4e0034cf90/aed88647-23ab-4d39-8483-5d5d397a526b/name_variations.csv)
+
+- You are provided two lists of names with intentional variations, including misspellings, different formats (e.g., "John Smith" vs. "Smith, John"), abbreviations, or extra spaces.
+- Implement a fuzzy search algorithm to match names between the two lists, identifying potential matches despite the differences.

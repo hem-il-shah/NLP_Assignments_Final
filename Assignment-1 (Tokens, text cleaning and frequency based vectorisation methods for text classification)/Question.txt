@@ -1,0 +1,24 @@
+# Practical assignment
+
+Build a text classifier which detect spam emails.
+
+- Dataset to be used: https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset/data
+- Tasks:
+    1. Perform EDA on the text data:
+        - Find the 10 most frequent words for each class (remove stopwords first)
+        - Find the 10 most frequent bi-rgams each class  (remove stopwords first)
+        - Find the 10 most frequent tri-rgams each class  (remove stopwords first)
+        - Create wordcloud each class (remove stopwords first)
+    2. Convert the text to vectors using `Bag-of-words` model.
+    3. Apply any `machine learning model` and record the `F1-score`.
+    4. Repeat [2] and [3] but now with Tf-IDF vectors.
+    5. Add `text preprocessing` steps and repeat [3] with Tf-IDF vectors. Preprocessing steps to be used:
+        - tokenize the text
+        - convert to lower case
+        - remove stop words
+        - remove email-ids, urls and html tags if any
+        - remove numbers
+        - remove punctuation marks
+        - apply Lemmatization to each token
+    6. List out the scores of each model at the end of the notebook. (There should be scores of 3 methods - BoW, Tf-IDF, Tf-IDF with text preprocessing. Make sure to use the same model for all experiments).
+- Deadline - `27th July, 2024`

@@ -1,0 +1,13 @@
+# Assignment
+
+## Task 1 - Match user queries with resolved queries
+
+[resolved_queries.csv](https://prod-files-secure.s3.us-west-2.amazonaws.com/2ad6026b-7cdc-4780-99a4-6e4e0034cf90/f73c395d-ddeb-4896-a162-9e5331d6b36b/resolved_queries.csv)
+
+[new_queries.csv](https://prod-files-secure.s3.us-west-2.amazonaws.com/2ad6026b-7cdc-4780-99a4-6e4e0034cf90/e4ac3c6f-34ae-4175-8261-c664ce953f23/new_queries.csv)
+
+- You have been given 2 files: one has user queries which are already resolved and the other has new unresolved queries.
+- Your task is to match unresolved queries with already resolved queries using Fuzzy Search.
+- Check which fuzzy search method best suits the task. Also find a suitable similarity threshold for this task.
+- Also Use BoW/Tf-IDF with cosiine similarity to do the same.
+- Feel free to use any preprocessing technique if it is relevant for the task.
